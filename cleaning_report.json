@@ -1,0 +1,538 @@
+{
+  "groups": [
+    {
+      "groupId": 0,
+      "records": [
+        {
+          "tsid": "Asia_236",
+          "dataSetName": "Asi-Dasuopu.Thompson.2000",
+          "decision": "keep"
+        },
+        {
+          "tsid": "IC00THDS03B",
+          "dataSetName": "IC00THDS",
+          "decision": "keep"
+        },
+        {
+          "tsid": "IC00THDS03A",
+          "dataSetName": "IC00THDS",
+          "decision": "remove"
+        }
+      ],
+      "notes": "removed by exact duplicate detection"
+    },
+    {
+      "groupId": 1,
+      "records": [
+        {
+          "tsid": "Asia_335",
+          "dataSetName": "Asi-SO90-39KG_SO130-275KL.Munz.2015",
+          "decision": "keep"
+        },
+        {
+          "tsid": "O2kLR_116",
+          "dataSetName": "Ocn-ArabianSea.Doose-Rolinski.2001",
+          "decision": "remove"
+        },
+        {
+          "tsid": "O2kLR_114",
+          "dataSetName": "Ocn-ArabianSea.Doose-Rolinski.2001",
+          "decision": "keep"
+        }
+      ],
+      "notes": "removed by exact duplicate detection"
+    },
+    {
+      "groupId": 2,
+      "records": [
+        {
+          "tsid": "Ocean2kHR_001_iso2k",
+          "dataSetName": "CO00COKY",
+          "decision": "remove"
+        },
+        {
+          "tsid": "Ocean2kHR_001",
+          "dataSetName": "Ocn-Malindi.Cole.2000",
+          "decision": "keep"
+        }
+      ],
+      "notes": "removed by exact duplicate detection"
+    },
+    {
+      "groupId": 3,
+      "records": [
+        {
+          "tsid": "Ocean2kHR_019_iso2k",
+          "dataSetName": "CO00FERA",
+          "decision": "remove"
+        },
+        {
+          "tsid": "Ocean2kHR_019",
+          "dataSetName": "Ocn-RedSea.Felis.2000",
+          "decision": "keep"
+        }
+      ],
+      "notes": "removed by exact duplicate detection"
+    },
+    {
+      "groupId": 4,
+      "records": [
+        {
+          "tsid": "Ocean2kHR_006_iso2k",
+          "dataSetName": "CO03CHBA",
+          "decision": "remove"
+        },
+        {
+          "tsid": "Ocean2kHR_006",
+          "dataSetName": "Ocn-Lombok.Charles.2003",
+          "decision": "keep"
+        }
+      ],
+      "notes": "removed by exact duplicate detection"
+    },
+    {
+      "groupId": 5,
+      "records": [
+        {
+          "tsid": "Ocean2kHR_013_iso2k",
+          "dataSetName": "CO04PFRE",
+          "decision": "remove"
+        },
+        {
+          "tsid": "Ocean2kHR_013",
+          "dataSetName": "Ocn-Reunion.Pfeiffer.2004",
+          "decision": "keep"
+        }
+      ],
+      "notes": "removed by exact duplicate detection"
+    },
+    {
+      "groupId": 6,
+      "records": [
+        {
+          "tsid": "Ocean2kHR_020_iso2k",
+          "dataSetName": "CO04ZIMG",
+          "decision": "remove"
+        },
+        {
+          "tsid": "Ocean2kHR_020",
+          "dataSetName": "Ocn-Ifaty4.Zinke.2004",
+          "decision": "keep"
+        }
+      ],
+      "notes": "removed by exact duplicate detection"
+    },
+    {
+      "groupId": 7,
+      "records": [
+        {
+          "tsid": "Ocean2kHR_007_iso2k",
+          "dataSetName": "CO06DATZ",
+          "decision": "remove"
+        },
+        {
+          "tsid": "Ocean2kHR_007",
+          "dataSetName": "Ocn-Mafia.Damassa.2006",
+          "decision": "keep"
+        }
+      ],
+      "notes": "removed by exact duplicate detection"
+    },
+    {
+      "groupId": 8,
+      "records": [
+        {
+          "tsid": "CO08KIPR01A",
+          "dataSetName": "CO08KIPR",
+          "decision": "remove"
+        },
+        {
+          "tsid": "Ocean2kHR_099",
+          "dataSetName": "Ocn-TurrumoteReefPuertoRico.Kilbourne.2008",
+          "decision": "keep"
+        }
+      ],
+      "notes": "removed by exact duplicate detection"
+    },
+    {
+      "groupId": 9,
+      "records": [
+        {
+          "tsid": "Ocean2kHR_026_iso2k",
+          "dataSetName": "CO14ZIHO",
+          "decision": "remove"
+        },
+        {
+          "tsid": "Ocean2kHR_023",
+          "dataSetName": "Ocn-HoutmanAbrolhos.Kuhnert.1999",
+          "decision": "keep"
+        },
+        {
+          "tsid": "Ocean2kHR_026",
+          "dataSetName": "Ocn-HoutmanAbrolhosHAB10A.Zinke.2014",
+          "decision": "keep"
+        },
+        {
+          "tsid": "CO99KUHO01Aa",
+          "dataSetName": "CO99KUHO",
+          "decision": "remove"
+        },
+        {
+          "tsid": "CO99KUHO01Ab",
+          "dataSetName": "CO99KUHO",
+          "decision": "remove"
+        }
+      ],
+      "notes": "removed by exact duplicate detection"
+    },
+    {
+      "groupId": 10,
+      "records": [
+        {
+          "tsid": "CO94HEAQ02A",
+          "dataSetName": "CO94HEAQ",
+          "decision": "keep"
+        },
+        {
+          "tsid": "Ocean2kHR_014",
+          "dataSetName": "Ocn-AqabaJordanAQ18.Heiss.1999",
+          "decision": "keep"
+        },
+        {
+          "tsid": "CO94HEAQ01A",
+          "dataSetName": "CO94HEAQ",
+          "decision": "remove"
+        }
+      ],
+      "notes": "removed by exact duplicate detection"
+    },
+    {
+      "groupId": 11,
+      "records": [
+        {
+          "tsid": "Ocean2kHR_138_iso2k",
+          "dataSetName": "CO94LISE",
+          "decision": "remove"
+        },
+        {
+          "tsid": "Ocean2kHR_138",
+          "dataSetName": "Ocn-SecasIslandPanama.Linsley.1994",
+          "decision": "keep"
+        }
+      ],
+      "notes": "removed by exact duplicate detection"
+    },
+    {
+      "groupId": 12,
+      "records": [
+        {
+          "tsid": "CO96SWBB01A",
+          "dataSetName": "CO96SWBB",
+          "decision": "remove"
+        },
+        {
+          "tsid": "Ocean2kHR_118",
+          "dataSetName": "Ocn-BiscayneBay.Swart.1996",
+          "decision": "keep"
+        }
+      ],
+      "notes": "removed by exact duplicate detection"
+    },
+    {
+      "groupId": 13,
+      "records": [
+        {
+          "tsid": "CO96SWFB01A",
+          "dataSetName": "CO96SWFB",
+          "decision": "remove"
+        },
+        {
+          "tsid": "Ocean2kHR_116",
+          "dataSetName": "Ocn-FloridaBay.Swart.1996",
+          "decision": "keep"
+        }
+      ],
+      "notes": "removed by exact duplicate detection"
+    },
+    {
+      "groupId": 14,
+      "records": [
+        {
+          "tsid": "SAm_035_iso2k",
+          "dataSetName": "IC13THQU",
+          "decision": "remove"
+        },
+        {
+          "tsid": "SAm_035",
+          "dataSetName": "SAm-QuelccayaIceCap.Thompson.2013",
+          "decision": "keep"
+        }
+      ],
+      "notes": "removed by exact duplicate detection"
+    },
+    {
+      "groupId": 15,
+      "records": [
+        {
+          "tsid": "LPDe51d17e8",
+          "dataSetName": "Ocn-CariacoBasin.Black.2007",
+          "decision": "keep"
+        },
+        {
+          "tsid": "LPD708fb697",
+          "dataSetName": "Ocn-CariacoBasin.Black.2007",
+          "decision": "remove"
+        }
+      ],
+      "notes": "removed by exact duplicate detection"
+    },
+    {
+      "groupId": 16,
+      "records": [
+        {
+          "tsid": "LPDcda1c277",
+          "dataSetName": "Ocn-CariacoBasin.Lea.2003",
+          "decision": "keep"
+        },
+        {
+          "tsid": "LPD806644b2",
+          "dataSetName": "Ocn-CariacoBasin.Lea.2003",
+          "decision": "remove"
+        }
+      ],
+      "notes": "removed by exact duplicate detection"
+    },
+    {
+      "groupId": 17,
+      "records": [
+        {
+          "tsid": "LPDf7bace53",
+          "dataSetName": "Ocn-DryTortugas.Lund.2006",
+          "decision": "keep"
+        },
+        {
+          "tsid": "LPD9b023bc9",
+          "dataSetName": "Ocn-DryTortugas.Lund.2006",
+          "decision": "remove"
+        }
+      ],
+      "notes": "removed by exact duplicate detection"
+    },
+    {
+      "groupId": 18,
+      "records": [
+        {
+          "tsid": "O2kLR_066",
+          "dataSetName": "Ocn-DryTortugasA.Lund.2006",
+          "decision": "keep"
+        },
+        {
+          "tsid": "O2kLR_068",
+          "dataSetName": "Ocn-DryTortugasA.Lund.2006",
+          "decision": "remove"
+        }
+      ],
+      "notes": "removed by exact duplicate detection"
+    },
+    {
+      "groupId": 19,
+      "records": [
+        {
+          "tsid": "LPD13a78f9b",
+          "dataSetName": "Ocn-EasternTropicalNorthAtlantic.Kuhnert.2011",
+          "decision": "keep"
+        },
+        {
+          "tsid": "LPD34478ed4",
+          "dataSetName": "Ocn-EasternTropicalNorthAtlantic.Kuhnert.2011",
+          "decision": "remove"
+        }
+      ],
+      "notes": "removed by exact duplicate detection"
+    },
+    {
+      "groupId": 20,
+      "records": [
+        {
+          "tsid": "LPD7c7e19c5",
+          "dataSetName": "Ocn-GreatBahamaBank.Lund.2006",
+          "decision": "keep"
+        },
+        {
+          "tsid": "LPDe6c52b99-dup",
+          "dataSetName": "Ocn-GreatBahamaBank.Lund.2006",
+          "decision": "remove"
+        }
+      ],
+      "notes": "removed by exact duplicate detection"
+    },
+    {
+      "groupId": 21,
+      "records": [
+        {
+          "tsid": "LPDefb3d2b0",
+          "dataSetName": "Ocn-GreatBahamaBank.Richter.2006",
+          "decision": "keep"
+        },
+        {
+          "tsid": "LPDc07746c5",
+          "dataSetName": "Ocn-GreatBahamaBank.Richter.2006",
+          "decision": "remove"
+        }
+      ],
+      "notes": "removed by exact duplicate detection"
+    },
+    {
+      "groupId": 22,
+      "records": [
+        {
+          "tsid": "LPD9cc3baf6-dup",
+          "dataSetName": "Ocn-GulfofGuinea.Weldeab.2007",
+          "decision": "keep"
+        },
+        {
+          "tsid": "LPD716b88d0",
+          "dataSetName": "Ocn-GulfofGuinea.Weldeab.2007",
+          "decision": "remove"
+        }
+      ],
+      "notes": "removed by exact duplicate detection"
+    },
+    {
+      "groupId": 23,
+      "records": [
+        {
+          "tsid": "O2kLR_135",
+          "dataSetName": "Ocn-MakassarStrait.Linsley.2010",
+          "decision": "keep"
+        },
+        {
+          "tsid": "O2kLR_137",
+          "dataSetName": "Ocn-MakassarStrait.Linsley.2010",
+          "decision": "remove"
+        }
+      ],
+      "notes": "removed by exact duplicate detection"
+    },
+    {
+      "groupId": 24,
+      "records": [
+        {
+          "tsid": "O2kLR_148",
+          "dataSetName": "Ocn-MakassarStrait.Oppo.2009",
+          "decision": "keep"
+        },
+        {
+          "tsid": "O2kLR_149",
+          "dataSetName": "Ocn-MakassarStrait.Oppo.2009",
+          "decision": "remove"
+        }
+      ],
+      "notes": "removed by exact duplicate detection"
+    },
+    {
+      "groupId": 25,
+      "records": [
+        {
+          "tsid": "Ocean2kHR_126",
+          "dataSetName": "Ocn-MontegoBayJamaica.Haase-Schramm.2003",
+          "decision": "keep"
+        },
+        {
+          "tsid": "Ocean2kHR_126_iso2k",
+          "dataSetName": "SS03HAJA",
+          "decision": "remove"
+        },
+        {
+          "tsid": "Ocean2kHR_128_iso2k",
+          "dataSetName": "SS03HAJA",
+          "decision": "keep"
+        }
+      ],
+      "notes": "removed by exact duplicate detection"
+    },
+    {
+      "groupId": 26,
+      "records": [
+        {
+          "tsid": "O2kLR_165",
+          "dataSetName": "Ocn-OkinawaTrough.Wu.2012",
+          "decision": "keep"
+        },
+        {
+          "tsid": "O2kLR_166",
+          "dataSetName": "Ocn-OkinawaTrough.Wu.2012",
+          "decision": "remove"
+        }
+      ],
+      "notes": "removed by exact duplicate detection"
+    },
+    {
+      "groupId": 27,
+      "records": [
+        {
+          "tsid": "LPDa77273bb",
+          "dataSetName": "Ocn-SouthAtlanticWestAfrica.Leduc.2010",
+          "decision": "keep"
+        },
+        {
+          "tsid": "LPD4dd77d54",
+          "dataSetName": "Ocn-SouthAtlanticWestAfrica.Leduc.2010",
+          "decision": "remove"
+        }
+      ],
+      "notes": "removed by exact duplicate detection"
+    },
+    {
+      "groupId": 28,
+      "records": [
+        {
+          "tsid": "LPD44b374e7",
+          "dataSetName": "Ocn-SouthChinaSea.Zhao.2006",
+          "decision": "keep"
+        },
+        {
+          "tsid": "LPD72fcea5b",
+          "dataSetName": "Ocn-SouthChinaSea.Zhao.2006",
+          "decision": "remove"
+        }
+      ],
+      "notes": "removed by exact duplicate detection"
+    },
+    {
+      "groupId": 29,
+      "records": [
+        {
+          "tsid": "O2kLR_082",
+          "dataSetName": "Ocn-SubTropicalEasternNorthAtlantic.deMenocal.2000",
+          "decision": "keep"
+        },
+        {
+          "tsid": "O2kLR_084",
+          "dataSetName": "Ocn-SubTropicalEasternNorthAtlantic.deMenocal.2000",
+          "decision": "remove"
+        }
+      ],
+      "notes": "removed by exact duplicate detection"
+    },
+    {
+      "groupId": 30,
+      "records": [
+        {
+          "tsid": "O2kLR_118",
+          "dataSetName": "Ocn-SWCoastOfIndia.Saraswat.2013",
+          "decision": "keep"
+        },
+        {
+          "tsid": "O2kLR_120",
+          "dataSetName": "Ocn-SWCoastOfIndia.Saraswat.2013",
+          "decision": "remove"
+        }
+      ],
+      "notes": "removed by exact duplicate detection"
+    }
+  ],
+  "datasetNotes": {
+    "Afr-P178-15P.Tierney.2015": "kept the long core"
+  }
+}
